@@ -6,6 +6,7 @@ I'm a 18-year-old Full-Stack & AI Engineer from Italy. I build web products, loc
 
 - 🔎 [DeepScan AI](https://deepscan.traflix.dev): AI-assisted security and launch-readiness audits for public web apps, with plain-language findings from a public HTTPS URL.
 - 📚 [Traflix Study](https://study.traflix.dev): turns notes, photos, and text-based PDFs into source-linked flashcards and practice questions.
+- 🔄 [Traflix Sharing](https://sharing.traflix.dev): browser-based file and folder transfers between two devices, paired by QR or a temporary code, without an account or server-side file storage.
 - 🛸 [DJI RC-N1C Flight Deck](https://github.com/iTzFrancesco/dji-rcn1c-flight-deck): open-source DJI RC-N1C input bridge with USB/Wi-Fi transport for PC and Android flight simulators.
 - 🎙️ [Traflix Voice](https://github.com/iTzFrancesco/Traflix-Voice): open-source dictation for Windows and Android. Windows supports local Parakeet TDT 0.6B v3 through sherpa-onnx and optional Groq Cloud; the Android preview uses Groq Cloud.
 - 🧠 [Traflix Space](https://github.com/iTzFrancesco/Traflix-Space): an ADE for coordinating multiple projects and agents, with live terminal sessions and workspace-aware Jarvis.
@@ -32,6 +33,10 @@ An AI-assisted security and launch-readiness audit for public web apps. Submit a
 ### [Traflix Study](https://study.traflix.dev)
 
 An AI-assisted study app that turns notes, photos, and text-based PDFs into flashcards, practice questions, or both. Every item links to the source material, and the one-at-a-time study flow lets students reveal answers and record attempts. Stack: Next.js/TypeScript, Supabase, QStash, and an OpenCode gateway.
+
+### [Traflix Sharing](https://sharing.traflix.dev)
+
+A browser-based utility for moving files and folders between two devices without an account or server-side file storage. Pair by QR or a temporary code, approve the incoming batch, and save the received items. File contents travel over WebRTC; the backend coordinates temporary sessions. Stack: Next.js/TypeScript, WebRTC, Upstash Redis, and Vercel.
 
 ### [DJI RC-N1C Flight Deck](https://github.com/iTzFrancesco/dji-rcn1c-flight-deck)
 
