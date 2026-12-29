@@ -32,7 +32,7 @@ I review the shape of a change rather than every line, and nothing ships without
 
 ### Traflix Streaming
 
-A private streaming platform for films and series, shared with a small invited audience. Metadata comes from TMDB and the player handles HLS across desktop, iPad, Android and LG webOS; when the upstream video source degrades, a proxy with health checks and a fallback path keeps playback running while telemetry shows what viewers actually hit. Accounts run on Supabase Auth; watch history and resume live in Postgres behind row-level security. Stack: HTML/CSS/JavaScript, Node.js on Vercel Functions, Express, PostgreSQL/Supabase, Hls.js, Gemini, Sentry, and PostHog.
+A private streaming platform for films and series, shared with a small invited audience. Metadata comes from TMDB and the player handles HLS across desktop, iPad, Android and LG webOS; when the upstream video source degrades, a proxy with health checks and a fallback path keeps playback running while telemetry shows what viewers actually hit. Accounts run on Supabase Auth; watch history and resume live in Postgres on Supabase, behind row-level security. Stack: HTML/CSS/JavaScript, Node.js on Vercel Functions, Express, PostgreSQL/Supabase, Hls.js, Gemini, Sentry, and PostHog.
 
 *Private: the repository and the platform are not public.*
 
