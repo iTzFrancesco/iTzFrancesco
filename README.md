@@ -34,13 +34,9 @@ I review the shape of a change rather than every line, and nothing ships without
 
 A private streaming platform for films and series, shared with a small invited audience. Metadata comes from TMDB and the player handles HLS across desktop, iPad, Android and LG webOS; when the upstream video source degrades, a proxy with health checks and a fallback path keeps playback running while telemetry shows what viewers actually hit. Accounts run on Supabase Auth; watch history and resume live in Postgres on Supabase, behind row-level security. Stack: HTML/CSS/JavaScript, Node.js on Vercel Functions, Express, PostgreSQL/Supabase, Hls.js, Gemini, Sentry, and PostHog.
 
-*Private: the repository and the platform are not public.*
-
 ### Agentic Coding Toolkit
 
 The toolbox I run every day with coding agents: a Python MCP server that exposes GitHub, Vercel and Supabase as scoped tools, reusable skills and repository rules that bound what an agent may change, and MacGyver, a supervisor that routes work across sessions and keeps project memory in Markdown. Stack: Python, MCP, Git, GitHub Actions, and PowerShell.
-
-*Private tooling: no public repository.*
 
 ### [Traflix Sharing](https://sharing.traflix.dev)
 
