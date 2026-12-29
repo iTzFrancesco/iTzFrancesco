@@ -1,6 +1,6 @@
 # Hi, I'm Francesco 👋
 
-I'm a 18-year-old Full-Stack & AI Engineer from Italy. I build web products, local-first AI tools, and hardware-to-software systems, taking them from interface to deployment since 2024.
+I'm an 18-year-old Applied AI Engineer from Italy. I build LLM-powered products, agent tooling, and the full stack behind them, taking them from interface to deployment since 2024.
 
 ## Start Here
 
@@ -14,15 +14,15 @@ I'm a 18-year-old Full-Stack & AI Engineer from Italy. I build web products, loc
 
 ## What I build
 
-Projects that turn messy workflows into focused tools, from AI tooling and community operations to voice and hardware interfaces. I focus on local-first architecture, practical UX, and the engineering details that make software reliable from first commit to deployment.
+Projects that turn messy workflows into focused tools, from LLM features and agent tooling to voice, hardware, and community operations. I focus on local-first architecture, practical UX, and the engineering details that make software reliable from first commit to deployment.
 
 ## AI workflow
 
-I use AI throughout software development to orchestrate tools and agents, plan projects and changes, create features, debug issues, and review results. I steer the process and verify what ships.
+I run AI through the work the way I would run a team: a scoped MCP server for GitHub, Vercel and Supabase, reusable skills and repository rules that bound what an agent may touch, and parallel agent sessions for planning, implementation and review. I steer the process and verify what ships.
 
 ## Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white) ![AI](https://img.shields.io/badge/AI-FF6B00?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Whisper](https://img.shields.io/badge/Whisper-000000?style=flat-square&logo=openai&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-1f6feb?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ## Selected work
 
@@ -60,4 +60,4 @@ I'm open to open-source collaborations, developer tools, and practical AI projec
 
 **Working on something interesting? Get in touch.**
 
-[Technical portfolio](https://dev.traflix.dev) · [Traflix Agency](https://www.traflix.dev) · [GitHub](https://github.com/iTzFrancesco) · [Email](mailto:francesco@traflix.dev) · [Discord](https://discord.com/users/811969190742327326)
+[Technical portfolio](https://dev.traflix.dev) · [Traflix Agency](https://www.traflix.dev) · [LinkedIn](https://www.linkedin.com/in/francesco-diclaudio-dev) · [GitHub](https://github.com/iTzFrancesco) · [Email](mailto:francesco@traflix.dev) · [Discord](https://discord.com/users/811969190742327326)
