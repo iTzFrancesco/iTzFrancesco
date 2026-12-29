@@ -5,6 +5,7 @@ I'm an 18-year-old Applied AI Engineer from Italy. I build LLM-powered products,
 ## Start Here
 
 - 🎬 **Traflix Streaming**: a streaming platform for films and series, shared with a small invited audience, with HLS playback across desktop, iPad, Android and LG webOS.
+- 🧰 **Agentic Coding Toolkit**: my everyday toolbox for coding agents, from a scoped MCP server for GitHub, Vercel and Supabase to MacGyver, the supervisor that routes work across sessions.
 - 🔎 [DeepScan AI](https://deepscan.traflix.dev): AI-assisted security and launch-readiness audits for public web apps, with plain-language findings from a public HTTPS URL.
 - 📚 [Traflix Study](https://study.traflix.dev): turns notes, photos, and text-based PDFs into source-linked flashcards and practice questions.
 - 🔄 [Traflix Sharing](https://sharing.traflix.dev): browser-based file and folder transfers between two devices, paired by QR or a temporary code, without an account or server-side file storage.
