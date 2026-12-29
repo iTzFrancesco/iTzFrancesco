@@ -8,7 +8,7 @@ I'm an 18-year-old Applied AI Engineer from Italy. I build LLM-powered products,
 - 📚 [Traflix Study](https://study.traflix.dev): turns notes, photos, and text-based PDFs into source-linked flashcards and practice questions.
 - 🔄 [Traflix Sharing](https://sharing.traflix.dev): browser-based file and folder transfers between two devices, paired by QR or a temporary code, without an account or server-side file storage.
 - 🛸 [DJI RC-N1C Flight Deck](https://github.com/iTzFrancesco/dji-rcn1c-flight-deck): open-source DJI RC-N1C input bridge with USB/Wi-Fi transport for PC and Android flight simulators.
-- 🎙️ [Traflix Voice](https://github.com/iTzFrancesco/Traflix-Voice): open-source dictation for Windows and Android. Windows supports local Parakeet TDT 0.6B v3 through sherpa-onnx and optional Groq Cloud; the Android preview uses Groq Cloud.
+- 🎙️ [Traflix Voice](https://github.com/iTzFrancesco/Traflix-Voice): open-source dictation for Windows and Android. Windows runs a local Parakeet Ultra model on GGUF with automatic GPU or CPU inference, plus optional Groq Cloud; the Android preview uses Groq Cloud.
 - 🧠 [Traflix Space](https://github.com/iTzFrancesco/Traflix-Space): an ADE for coordinating multiple projects and agents, with live terminal sessions and workspace-aware Jarvis.
 - 🧱 [GigaMC](https://gigamc2.netlify.app): full-stack community platform for tournaments, forums, and staff workflows.
 
@@ -44,7 +44,7 @@ A browser-based utility for moving files and folders between two devices without
 
 ### [Traflix Voice](https://github.com/iTzFrancesco/Traflix-Voice)
 
-An open-source dictation app for Windows and Android that turns speech into text in the active app. Windows supports local transcription with Parakeet TDT 0.6B v3 through sherpa-onnx, plus optional Groq Cloud; the Android preview uses Groq Cloud. On Windows, global hotkeys capture speech and paste the transcript into the focused app. Stack: Tauri/Rust, React/TypeScript, Python, sherpa-onnx, and Kotlin.
+An open-source dictation app for Windows and Android that turns speech into text in the active app. Windows runs a local Parakeet Ultra model on GGUF with automatic GPU or CPU inference, plus optional Groq Cloud; the Android preview uses Groq Cloud. On Windows, global hotkeys capture speech and paste the transcript into the focused app. Stack: Tauri/Rust, React/TypeScript, Kotlin, and transcribe.cpp.
 
 ## Collaboration
 
