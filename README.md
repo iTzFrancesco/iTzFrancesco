@@ -28,7 +28,7 @@ I run AI through the work the way I would run a team: a scoped MCP server for Gi
 
 ### Traflix Streaming
 
-A private streaming platform for films and series, used by a small invited audience. Metadata comes from TMDB and the player handles HLS across desktop, iPad, Android and LG webOS; when the upstream video source degrades, a proxy with health checks and a fallback path keeps playback running while telemetry shows what viewers actually hit. Accounts, watch history, resume and subscriptions run on Supabase Auth with row-level security. Stack: HTML/CSS/JavaScript, Node.js on Vercel Functions, Express, PostgreSQL/Supabase, Hls.js, Gemini, Stripe, Sentry, and PostHog.
+A private streaming platform for films and series, shared with a small invited audience. Metadata comes from TMDB and the player handles HLS across desktop, iPad, Android and LG webOS; when the upstream video source degrades, a proxy with health checks and a fallback path keeps playback running while telemetry shows what viewers actually hit. Accounts, watch history and resume run on Supabase Auth with row-level security. Stack: HTML/CSS/JavaScript, Node.js on Vercel Functions, Express, PostgreSQL/Supabase, Hls.js, Gemini, Sentry, and PostHog.
 
 *Private: the repository and the platform are not public.*
 
