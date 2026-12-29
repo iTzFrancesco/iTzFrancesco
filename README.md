@@ -4,6 +4,7 @@ I'm an 18-year-old Applied AI Engineer from Italy. I build LLM-powered products,
 
 ## Start Here
 
+- 🎬 **Traflix Streaming** (private): a streaming platform for films and series, shared with a small invited audience, with HLS playback across desktop, iPad, Android and LG webOS.
 - 🔎 [DeepScan AI](https://deepscan.traflix.dev): AI-assisted security and launch-readiness audits for public web apps, with plain-language findings from a public HTTPS URL.
 - 📚 [Traflix Study](https://study.traflix.dev): turns notes, photos, and text-based PDFs into source-linked flashcards and practice questions.
 - 🔄 [Traflix Sharing](https://sharing.traflix.dev): browser-based file and folder transfers between two devices, paired by QR or a temporary code, without an account or server-side file storage.
@@ -18,13 +19,9 @@ Projects that turn messy workflows into focused tools, from LLM features and age
 
 ## AI in the loop
 
-Almost all the code I ship is written by agents. I own the part around it: the brief, the boundaries, and the proof that it works. Every change starts as a written brief (the goal, the files it may touch, the check that proves it), kept in the repository so the next session starts from the same picture instead of guessing.
+Agents write almost all of the code I ship. I write the brief, set the boundaries, and prove the result: every change starts as a written brief kept in the repo, and each agent only gets the tools it needs (GitHub, Vercel, Supabase through a local MCP server). MacGyver, my supervisor agent, routes the work across sessions and keeps project memory.
 
-I split the work across Claude Code, Codex and OpenCode. Each one only sees the tools it needs: GitHub, Vercel and Supabase, served through a local MCP server. MacGyver, the supervisor agent, routes the work across sessions and keeps the memory of what each project decided.
-
-I do not read every line, and I do not pretend to. I read the shape of a change: what it touched, how much it grew, whether a test would fail without it. Small commits keep a bad change one revert away. Then the proof: narrow test, lint, build, the route opened in a browser at two widths, and on the live products the logs and telemetry after the deploy. When something breaks, the fix starts from the real behaviour of the app.
-
-Code is the cheapest part of this now. What I spend the day on is the idea and the logic behind it, and the phrase I keep coming back to is antirez's "[control the ideas, not the code](https://antirez.com/news/169)".
+I review the shape of a change rather than every line, and nothing ships without tests, a build and a browser check, then logs and telemetry once it is live. Code is the cheap part now: the idea and the logic behind it are the job ([control the ideas, not the code](https://antirez.com/news/169)).
 
 ## Stack
 
