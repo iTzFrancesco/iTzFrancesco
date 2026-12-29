@@ -26,33 +26,25 @@ I run AI through the work the way I would run a team: a scoped MCP server for Gi
 
 ## Selected work
 
-### [DeepScan AI](https://deepscan.traflix.dev)
+### Traflix Streaming
 
-An AI-assisted security and launch-readiness audit for public web apps. Submit a public HTTPS URL to get a plain-language report with prioritized findings across web security and production readiness, plus an infrastructure cost estimate. Stack: Next.js/TypeScript, Python, Supabase, QStash, Upstash Redis, and Vercel.
+A private streaming platform for films and series, used by a small invited audience. Playback keeps working when the video provider blocks or degrades: a proxy on an accepted egress, a health-checked fallback and a player tuned from session telemetry across browsers, iPad, Android and LG webOS. Accounts, watch history, resume and subscriptions run on Supabase Auth with row-level security. Stack: Next.js, Node.js, PostgreSQL/Supabase, Hls.js, Gemini, Stripe, Vercel, Sentry, and PostHog.
 
-### [Traflix Study](https://study.traflix.dev)
+*Private: the repository and the platform are not public.*
 
-An AI-assisted study app that turns notes, photos, and text-based PDFs into flashcards, practice questions, or both. Every item links to the source material, and the one-at-a-time study flow lets students reveal answers and record attempts. Stack: Next.js/TypeScript, Supabase, QStash, and an OpenCode gateway.
+### Agentic Coding Toolkit
+
+The toolbox I run every day with coding agents: a Python MCP server that exposes GitHub, Vercel and Supabase as scoped tools, reusable skills and repository rules that bound what an agent may change, and MacGyver, a supervisor that routes work across sessions and keeps project memory in Markdown. Stack: Python, MCP, Git, GitHub Actions, and PowerShell.
+
+*Private tooling: no public repository.*
 
 ### [Traflix Sharing](https://sharing.traflix.dev)
 
 A browser-based utility for moving files and folders between two devices without an account or server-side file storage. Pair by QR or a temporary code, approve the incoming batch, and save the received items. File contents travel over WebRTC; the backend coordinates temporary sessions. Stack: Next.js/TypeScript, WebRTC, Upstash Redis, and Vercel.
 
-### [DJI RC-N1C Flight Deck](https://github.com/iTzFrancesco/dji-rcn1c-flight-deck)
-
-An open-source bridge that lets a real DJI RC-N1C remote control PC and Android flight simulators instead of staying locked to the DJI ecosystem. It carries physical sticks and buttons across USB or Wi-Fi, translates them into simulator input, and exposes connection and signal state through a local dashboard. Stack: Python, USB/VCOM, UDP/Wi-Fi, and ViGEmBus.
-
 ### [Traflix Voice](https://github.com/iTzFrancesco/Traflix-Voice)
 
-An open-source dictation app for Windows and Android. On Windows, local transcription runs with Parakeet TDT 0.6B v3 through sherpa-onnx, while Groq Cloud is an optional provider. Global hotkeys send transcripts to the active Windows app through automatic paste. The Android preview uses Groq Cloud. Stack: Tauri/Rust, React/TypeScript, Python, sherpa-onnx, and Kotlin.
-
-### [Traflix Space](https://github.com/iTzFrancesco/Traflix-Space)
-
-An open-source ADE for coordinating multiple projects and agents. I use it as a control room: keep multiple workspaces and live terminal sessions available, run different coding agents side by side, and give each one a focused role instead of mixing every task into one chat. Jarvis adds workspace-aware context and controlled actions through the Codex App Server. Stack: React/TypeScript, Tauri/Rust, ConPTY, and xterm.js.
-
-### [GigaMC](https://gigamc2.netlify.app)
-
-A full-stack community platform that turns tournament, staff, and forum work into one operational system for a gaming community. It gives members one place to participate and gives staff the tools to manage applications, events, and day-to-day moderation through Discord sign-in and an admin panel. Stack: React/TypeScript, Node.js, Supabase/PostgreSQL, and Discord OAuth.
+An open-source dictation app for Windows and Android that turns speech into text in the active app. Windows supports local transcription with Parakeet TDT 0.6B v3 through sherpa-onnx, plus optional Groq Cloud; the Android preview uses Groq Cloud. On Windows, global hotkeys capture speech and paste the transcript into the focused app. Stack: Tauri/Rust, React/TypeScript, Python, sherpa-onnx, and Kotlin.
 
 ## Collaboration
 
